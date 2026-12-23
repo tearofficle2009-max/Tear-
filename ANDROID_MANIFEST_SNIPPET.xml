@@ -1,0 +1,15 @@
+<!-- Merge these permissions under <manifest> and this service under <application>.
+     Keep the MainActivity and other existing manifest entries. -->
+<uses-permission android:name="android.permission.RECORD_AUDIO" />
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+<service
+    android:name="flutter.overlay.window.flutter_overlay_window.OverlayService"
+    android:exported="false"
+    android:foregroundServiceType="specialUse">
+    <property
+        android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+        android:value="Displaying the user's explicitly enabled floating voice control panel over other apps" />
+</service>
