@@ -1,0 +1,25 @@
+name: voice_changer_studio
+description: Android floating 10-second record-and-play voice effects for gaming.
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  record: ^6.2.1
+  just_audio: ^0.10.4
+  path_provider: ^2.1.5
+  permission_handler: ^11.3.1
+  flutter_audio_fx: ^0.4.0
+  flutter_overlay_window: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
